@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Портфолио — Дневник</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">𝛌 Portfolio</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Меню</button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="diary.html" aria-current="page">Дневник</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-header">
+      <div class="container">
+        <h1>Дневник обучения</h1>
+        <p>Заметки, инсайты и скриншоты прогресса.</p>
+      </div>
+    </section>
+
+    <section aria-label="Записи дневника" class="diary-entries">
+      <div class="container">
+        <article class="entry-card animate-fade-in">
+          <div class="entry-media" role="button" tabindex="0" aria-label="Открыть изображение" data-image-src="images/diary-learning.jpg">
+            <img src="images/diary-learning.jpg" width="800" height="500" alt="Иллюстрация к записи: Освоение React и TypeScript" loading="lazy" decoding="async">
+          </div>
+          <div class="entry-body">
+            <div class="entry-meta"><time datetime="2024-03-15">15 марта 2024</time><span>5 мин</span></div>
+            <h2>Освоение React и TypeScript</h2>
+            <p class="entry-excerpt">Сегодня углубился в изучение TypeScript с React. Разобрался с типизацией пропсов и состояния компонентов.</p>
+            <p>Начал день с изучения TypeScript в контексте React. Особое внимание уделил типизации компонентов, пропсов и хуков. Создал несколько практических примеров, включая типизированный компонент формы с валидацией. Также изучил generics и их применение.</p>
+          </div>
+        </article>
+
+        <article class="entry-card animate-fade-in">
+          <div class="entry-media" role="button" tabindex="0" aria-label="Открыть изображение" data-image-src="images/diary-learning.jpg">
+            <img src="images/diary-learning.jpg" width="800" height="500" alt="Иллюстрация к записи: Адаптивная верстка и CSS Grid" loading="lazy" decoding="async">
+          </div>
+          <div class="entry-body">
+            <div class="entry-meta"><time datetime="2024-03-10">10 марта 2024</time><span>4 мин</span></div>
+            <h2>Адаптивная верстка и CSS Grid</h2>
+            <p class="entry-excerpt">Практиковался в создании адаптивных макетов с использованием CSS Grid и Flexbox.</p>
+            <p>Создал несколько адаптивных макетов, используя grid-template-areas и авторазмещение. Комбинировал Grid и Flexbox для сложных задач верстки.</p>
+          </div>
+        </article>
+
+        <article class="entry-card animate-fade-in">
+          <div class="entry-media" role="button" tabindex="0" aria-label="Открыть изображение" data-image-src="images/diary-learning.jpg">
+            <img src="images/diary-learning.jpg" width="800" height="500" alt="Иллюстрация к записи: Производительность веб-приложений" loading="lazy" decoding="async">
+          </div>
+          <div class="entry-body">
+            <div class="entry-meta"><time datetime="2024-03-05">5 марта 2024</time><span>6 мин</span></div>
+            <h2>Производительность веб‑приложений</h2>
+            <p class="entry-excerpt">Изучил техники оптимизации: lazy loading, code splitting, мемоизация.</p>
+            <p>Внедрил React.memo/useMemo/useCallback. Настроил ленивую загрузку маршрутов и разделение кода — время загрузки сократилось на 40%.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Галерея изображений">
+      <div class="container">
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/diary-learning.jpg" srcset="images/diary-learning.jpg 320w, images/diary-learning.jpg 640w, images/diary-learning.jpg 960w" sizes="(min-width: 1200px) 25vw, (min-width: 768px) 33vw, 90vw" width="640" height="400" alt="Скриншот 1">
+            <figcaption>День 1 — адаптивная сетка</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/diary-learning.jpg" srcset="images/diary-learning.jpg 320w, images/diary-learning.jpg 640w, images/diary-learning.jpg 960w" sizes="(min-width: 1200px) 25vw, (min-width: 768px) 33vw, 90vw" width="640" height="400" alt="Скриншот 2">
+            <figcaption>День 2 — модальное окно</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/diary-learning.jpg" srcset="images/diary-learning.jpg 320w, images/diary-learning.jpg 640w, images/diary-learning.jpg 960w" sizes="(min-width: 1200px) 25vw, (min-width: 768px) 33vw, 90vw" width="640" height="400" alt="Скриншот 3">
+            <figcaption>День 3 — оптимизация</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/diary-learning.jpg" srcset="images/diary-learning.jpg 320w, images/diary-learning.jpg 640w, images/diary-learning.jpg 960w" sizes="(min-width: 1200px) 25vw, (min-width: 768px) 33vw, 90vw" width="640" height="400" alt="Скриншот 4">
+            <figcaption>День 4 — доступность</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ваше имя</p>
+      <ul class="social" aria-label="Социальные сети">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="modal" id="image-modal" role="dialog" aria-modal="true" aria-labelledby="image-title" aria-describedby="image-desc" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="document">
+      <header class="modal-header">
+        <h2 id="image-title">Изображение</h2>
+        <button class="icon-button" data-close aria-label="Закрыть модальное окно">✕</button>
+      </header>
+      <div class="modal-content" id="image-desc">
+        <img id="modal-image" alt="Полноразмерное изображение" width="1200" height="800">
+        <p id="modal-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
+
+

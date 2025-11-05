@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet"></noscript>
+  <title>Портфолио — Главная</title>
+  <link rel="preload" as="image" href="images/hero-workspace.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">𝛌 Portfolio</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Меню</button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="diary.html">Дневник</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="materials.html">Материалы</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero full-bleed" aria-label="Герой">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">Создаю современные веб-приложения</h1>
+          <p class="hero-subtitle">Frontend-разработчик, специализирующийся на создании адаптивных и доступных веб-интерфейсов с использованием современных технологий.</p>
+          <p>
+            <a class="button primary" href="projects.html">Смотреть проекты</a>
+          </p>
+        </div>
+        <picture>
+          <source type="image/avif" srcset="
+            images/hero-workspace-320.avif 320w,
+            images/hero-workspace-640.avif 640w,
+            images/hero-workspace-1024.avif 1024w,
+            images/hero-workspace-1600.avif 1600w">
+          <source type="image/webp" srcset="
+            images/hero-workspace-320.webp 320w,
+            images/hero-workspace-640.webp 640w,
+            images/hero-workspace-1024.webp 1024w,
+            images/hero-workspace-1600.webp 1600w">
+          <img
+            src="images/hero-workspace.jpg"
+            width="1024" height="640"
+            alt="Рабочее место разработчика с ноутбуком"
+            sizes="(min-width: 1200px) 50vw, 100vw"
+            fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+    </section>
+
+    <section class="projects-preview" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Избранные проекты</h2>
+        <div class="project-grid" data-container>
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p1">
+            <picture>
+              <source type="image/avif" srcset="
+                images/project-web-320.avif 320w,
+                images/project-web-560.avif 560w,
+                images/project-web-640.avif 640w">
+              <source type="image/webp" srcset="
+                images/project-web-320.webp 320w,
+                images/project-web-560.webp 560w,
+                images/project-web-640.webp 640w">
+              <img loading="lazy" decoding="async" src="images/project-web.jpg" width="640" height="400" alt="Скриншот проекта 1" sizes="(min-width: 1200px) 33vw, (min-width: 600px) 50vw, 100vw">
+            </picture>
+            <div class="card-body">
+              <h3>Веб-приложение</h3>
+              <p>Современное веб‑приложение с адаптивным дизайном и интуитивным интерфейсом.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>HTML</li><li>CSS</li><li>JS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p2">
+            <picture>
+              <source type="image/avif" srcset="
+                images/project-mobile-320.avif 320w,
+                images/project-mobile-560.avif 560w,
+                images/project-mobile-640.avif 640w">
+              <source type="image/webp" srcset="
+                images/project-mobile-320.webp 320w,
+                images/project-mobile-560.webp 560w,
+                images/project-mobile-640.webp 640w">
+              <img loading="lazy" decoding="async" src="images/project-mobile.jpg" width="640" height="400" alt="Скриншот проекта 2" sizes="(min-width: 1200px) 33vw, (min-width: 600px) 50vw, 100vw">
+            </picture>
+            <div class="card-body">
+              <h3>Мобильное приложение</h3>
+              <p>Кроссплатформенное приложение для iOS и Android с нативной производительностью.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>React</li><li>Node</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p3">
+            <picture>
+              <source type="image/avif" srcset="
+                images/project-ecommerce-320.avif 320w,
+                images/project-ecommerce-560.avif 560w,
+                images/project-ecommerce-640.avif 640w">
+              <source type="image/webp" srcset="
+                images/project-ecommerce-320.webp 320w,
+                images/project-ecommerce-560.webp 560w,
+                images/project-ecommerce-640.webp 640w">
+              <img loading="lazy" decoding="async" src="images/project-ecommerce.jpg" width="640" height="400" alt="Скриншот проекта 3" sizes="(min-width: 1200px) 33vw, (min-width: 600px) 50vw, 100vw">
+            </picture>
+            <div class="card-body">
+              <h3>E‑commerce платформа</h3>
+              <p>Полнофункциональная платформа с оплатами, инвентарём и аналитикой.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>a11y</li><li>Perf</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">Мои преимущества</h2>
+        <p class="lead">Фокус на качестве, дизайне и скорости.</p>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 9l-4 3 4 3M16 9l4 3-4 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 20l3-16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Чистый код</h3>
+            <p>Следую лучшим практикам и стандартам индустрии.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M19 11a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 21l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Современный дизайн</h3>
+            <p>Создаю красивые и функциональные интерфейсы.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13 10V3l-2 2v5H6l6 11 6-11h-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Производительность</h3>
+            <p>Оптимизирую каждый аспект для максимальной скорости.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ваше имя. Есть вопросы? <a href="contacts.html">Свяжитесь со мной</a>.</p>
+      <ul class="social" aria-label="Социальные сети">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="document">
+      <header class="modal-header">
+        <h2 id="modal-title">Заголовок проекта</h2>
+        <button class="icon-button" data-close aria-label="Закрыть модальное окно">✕</button>
+      </header>
+      <div class="modal-content" id="modal-desc">
+        <p>Описание проекта и ссылки.</p>
+        <p><a href="#" class="button" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="#" class="button" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
+
+

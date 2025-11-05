@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Портфолио — Контакты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">𝛌 Portfolio</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Меню</button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="diary.html">Дневник</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-header">
+      <div class="container">
+        <h1>Свяжитесь со мной</h1>
+        <p>Заполните форму — я отвечу как можно скорее.</p>
+      </div>
+    </section>
+
+    <section aria-label="Форма обратной связи">
+      <div class="container">
+        <form id="contact-form" novalidate aria-describedby="form-help form-errors">
+          <div id="form-help" class="sr-only">Поля, отмеченные *, обязательны.</div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name">Имя *</label>
+              <input id="name" name="name" type="text" placeholder="Ваше имя" required minlength="2" aria-invalid="false" aria-describedby="name-hint name-error" autocomplete="name" inputmode="text">
+              <div id="name-hint" class="field-hint">Как к вам обращаться</div>
+              <div id="name-error" class="field-error" role="alert" aria-live="polite"></div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required aria-invalid="false" aria-describedby="email-hint email-error" autocomplete="email" inputmode="email">
+              <div id="email-hint" class="field-hint">Мы не передаем ваш email третьим лицам</div>
+              <div id="email-error" class="field-error" role="alert" aria-live="polite"></div>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label for="message">Сообщение *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Ваше сообщение" required minlength="10" aria-invalid="false" aria-describedby="message-hint message-error"></textarea>
+              <div id="message-hint" class="field-hint">Минимум 10 символов</div>
+              <div id="message-error" class="field-error" role="alert" aria-live="polite"></div>
+            </div>
+          </div>
+          <div id="form-errors" class="form-errors" role="alert" aria-live="assertive"></div>
+          <div class="form-actions">
+            <button type="submit" class="button primary">Отправить</button>
+            <button type="reset" class="button">Сбросить</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ваше имя</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="thanks-modal" role="dialog" aria-modal="true" aria-labelledby="thanks-title" aria-describedby="thanks-desc" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="document">
+      <header class="modal-header">
+        <h2 id="thanks-title">Спасибо!</h2>
+        <button class="icon-button" data-close aria-label="Закрыть модальное окно">✕</button>
+      </header>
+      <div class="modal-content" id="thanks-desc">
+        <p>Спасибо за ваше сообщение! Я свяжусь с вами в ближайшее время.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
+
+

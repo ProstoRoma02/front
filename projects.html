@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Портфолио — Проекты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">𝛌 Portfolio</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Меню</button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html" aria-current="page">Проекты</a></li>
+          <li><a href="diary.html">Дневник</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-header">
+      <div class="container">
+        <h1>Проекты</h1>
+        <p>Подборка учебных и пет‑проектов. Клик по карточке — детали в модальном окне.</p>
+      </div>
+    </section>
+
+    <section aria-label="Галерея проектов">
+      <div class="container">
+        <div class="project-grid" data-container>
+          <!-- Repeatable project cards -->
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p1">
+            <img loading="lazy" decoding="async" src="images/project-web.jpg" width="640" height="400" alt="Скриншот проекта 1">
+            <div class="card-body">
+              <h2 class="card-title">Веб-приложение</h2>
+              <p class="card-desc">Современное веб‑приложение с адаптивным дизайном и интуитивным интерфейсом.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>HTML</li><li>CSS</li><li>JS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p2">
+            <img loading="lazy" decoding="async" src="images/project-mobile.jpg" width="640" height="400" alt="Скриншот проекта 2">
+            <div class="card-body">
+              <h2 class="card-title">Мобильное приложение</h2>
+              <p class="card-desc">Кроссплатформенное приложение для iOS и Android с нативной производительностью.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>React</li><li>Node</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p3">
+            <img loading="lazy" decoding="async" src="images/project-ecommerce.jpg" width="640" height="400" alt="Скриншот проекта 3">
+            <div class="card-body">
+              <h2 class="card-title">E‑commerce платформа</h2>
+              <p class="card-desc">Масштабируемая платформа с оплатами, инвентарём и аналитикой.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>a11y</li><li>Perf</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-id="p4">
+            <img loading="lazy" decoding="async" src="images/project-dashboard.jpg" width="640" height="400" alt="Скриншот проекта 4">
+            <div class="card-body">
+              <h2 class="card-title">Аналитическая панель</h2>
+              <p class="card-desc">Dashboard для визуализации данных и аналитики в реальном времени.</p>
+              <ul class="tags" aria-label="Теги">
+                <li>Vue</li><li>D3</li><li>Node</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ваше имя</p>
+      <ul class="social" aria-label="Социальные сети">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="document">
+      <header class="modal-header">
+        <h2 id="modal-title">Детали проекта</h2>
+        <button class="icon-button" data-close aria-label="Закрыть модальное окно">✕</button>
+      </header>
+      <div class="modal-content" id="modal-desc">
+        <p>Тут будет динамически подставлено содержимое.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
+
+

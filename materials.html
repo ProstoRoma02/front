@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Учебные материалы — Практики 17–18</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="На главную">𝛌 Portfolio</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Меню</button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="diary.html">Дневник</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="materials.html" aria-current="page">Материалы</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container" aria-labelledby="materials-title">
+      <h1 id="materials-title">Учебные материалы: Практики 17–18</h1>
+      <p class="lead">Материалы по доступности (A11y): аудит, улучшения и использование Lighthouse.</p>
+
+      <nav aria-label="Быстрая навигация по разделам" class="section-nav">
+        <ul>
+          <li><a href="#practice-17">Практика 17 — A11y-аудит и обеспечение доступности</a></li>
+          <li><a href="#practice-18">Практика 18 — Lighthouse и анализ доступности</a></li>
+        </ul>
+      </nav>
+
+      <section id="practice-17" aria-labelledby="p17-title">
+        <h2 id="p17-title">Практика 17: A11y-аудит и обеспечение доступности</h2>
+        <p><strong>Ссылка на материал:</strong> <a href="https://github.com/astafiev-rustam/frontend-and-backend-development/tree/practice-1-17" target="_blank" rel="noopener noreferrer">Репозиторий практики 17</a></p>
+        <p>Тема: семантическая HTML-разметка, ARIA-атрибуты, управление с клавиатуры, работа со скринридерами.</p>
+
+        <details>
+          <summary>Краткие цели занятия</summary>
+          <ul>
+            <li>Провести ручной A11y-аудит и найти типичные проблемы.</li>
+            <li>Использовать семантические теги (<code>nav</code>, <code>a</code>, <code>button</code> и др.).</li>
+            <li>Добавить фокус-стили, управление Tab/Shift+Tab, Enter/Space.</li>
+            <li>Корректно применить ARIA: <code>aria-label</code>, <code>aria-current</code>, <code>role</code> и др.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Задание: страница контактов</summary>
+          <p>Обеспечить доступность и провести ручное тестирование для страницы <code>contacts.html</code>.</p>
+          <ul>
+            <li><strong>Семантика:</strong> корректные теги (<code>form</code>, <code>fieldset</code>, <code>legend</code>), заголовки h1–h6.</li>
+            <li><strong>Формы:</strong> связки <code>label</code>↔<code>input</code>, <code>required</code> и <code>aria-required</code>, ошибки с <code>aria-invalid</code> и <code>aria-describedby</code>.</li>
+            <li><strong>Клавиатура:</strong> логичный порядок фокуса, видимый фокус, Enter/Space для действий.</li>
+            <li><strong>ARIA:</strong> корректные <code>aria-label</code>, <code>aria-labelledby</code>, <code>aria-describedby</code>; состояния (<code>aria-expanded</code>, <code>aria-pressed</code>, <code>aria-current</code>), живые регионы.</li>
+            <li><strong>Цвет и контраст:</strong> минимум 4.5:1; не полагаться только на цвет.</li>
+          </ul>
+        </details>
+      </section>
+
+      <hr aria-hidden="true">
+
+      <section id="practice-18" aria-labelledby="p18-title">
+        <h2 id="p18-title">Практика 18: Lighthouse и анализ проблем доступности</h2>
+        <p><strong>Ссылка на материал:</strong> <a href="https://github.com/astafiev-rustam/frontend-and-backend-development/tree/practice-1-18" target="_blank" rel="noopener noreferrer">Репозиторий практики 18</a></p>
+        <p>Lighthouse помогает выявлять и приоритизировать проблемы доступности, давать рекомендации и отслеживать прогресс.</p>
+
+        <details>
+          <summary>Как запустить Lighthouse</summary>
+          <ol>
+            <li>Откройте DevTools (F12) → вкладка Lighthouse.</li>
+            <li>Выберите категорию «Accessibility» и нужную платформу (Desktop/Mobile).</li>
+            <li>Нажмите «Generate report» и изучите рекомендации.</li>
+          </ol>
+        </details>
+
+        <details>
+          <summary>Задание: анализ и отчёты</summary>
+          <ul>
+            <li>Проанализировать доступность страницы контактов и устранить проблемы из отчёта.</li>
+            <li>Провести анализ 5 страниц/сервисов в интернете, сохранить отчёты в PDF как <code>страницаX.pdf</code> и добавить в репозиторий.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section aria-labelledby="exam-title">
+        <h2 id="exam-title">Контрольная работа №3</h2>
+        <p>Выполнить набор заданий по практикам 15–18. Срок выставления оценки — 13 неделя.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ваше имя. Есть вопросы? <a href="contacts.html">Свяжитесь со мной</a>.</p>
+      <ul class="social" aria-label="Социальные сети">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
+
+
